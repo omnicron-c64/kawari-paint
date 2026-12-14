@@ -1,0 +1,65 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "jiffydos": false,
+      "passed": true,
+      "checks": [
+        "Mouse range controls, Spread RGB/YUV and editor accepts",
+        "Canonical palette survives non-destructive reverse cycling",
+        "Four-layer PCR1 project save/load and active-only gradient/undo",
+        "Invalid range header rejected without losing settings, layers, palette, brush or history"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "jiffydos": false,
+      "passed": true,
+      "checks": [
+        "Mouse range controls, Spread RGB/YUV and editor accepts",
+        "Canonical palette survives non-destructive reverse cycling",
+        "Four-layer PCR1 project save/load and active-only gradient/undo",
+        "Invalid range header rejected without losing settings, layers, palette, brush or history"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "jiffydos": true,
+      "passed": true,
+      "checks": [
+        "Mouse range controls, Spread RGB/YUV and editor accepts",
+        "Canonical palette survives non-destructive reverse cycling",
+        "Four-layer PCR1 project save/load and active-only gradient/undo",
+        "Invalid range header rejected without losing settings, layers, palette, brush or history"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "scale": 4,
+      "passed": true,
+      "exact_panes": 6,
+      "checks": [
+        "Layer-only zoom ellipse gradients and exact clean previews",
+        "Shade shifts covered indices and undo preserves range settings",
+        "Exact reference/grid/zoom projections after gradient, Shade and undo"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "scale": 8,
+      "passed": true,
+      "exact_panes": 6,
+      "checks": [
+        "Layer-only zoom ellipse gradients and exact clean previews",
+        "Shade shifts covered indices and undo preserves range settings",
+        "Exact reference/grid/zoom projections after gradient, Shade and undo"
+      ]
+    }
+  ]
+}

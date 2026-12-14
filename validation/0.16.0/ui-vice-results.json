@@ -1,0 +1,36 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "vice_binary_sha256": "2beffb6b5b9768885d95ef98a304693e8b81e565bd32f853f0ad6fc98c0b5c6f",
+  "runner_sha256": "df945fe1387a58469f6074cc8eef595368aedf0dbaffe91564202d1f8105aadc",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "exact_frames": 32,
+      "custom_brush_preserved": true
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 16384,
+      "passed": true,
+      "exact_frames": 32,
+      "custom_brush_preserved": true
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 512,
+      "passed": true,
+      "exact_frames": 32,
+      "custom_brush_preserved": true
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "exact_frames": 32,
+      "custom_brush_preserved": true
+    }
+  ],
+  "scope": "Seven DPaint-style menus, presets, drag resize, diagonal tools, palette, dotted/continuous paint, custom brush on vectors, undo and UI/document separation"
+}

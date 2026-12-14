@@ -1,0 +1,48 @@
+{
+  "version": "0.16.0",
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "test_host": "isolated Kawari VICE host",
+  "test_root": "<test-workspace>",
+  "standards": [
+    "PAL",
+    "NTSC"
+  ],
+  "supported_reu_kb": [
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+  ],
+  "rejected_reu_kb": [
+    0,
+    128,
+    256
+  ],
+  "rom_payloads_included": false,
+  "physical_tc64_tested": false,
+  "artwork": "Generated test fixtures only",
+  "binaries": {
+    "vice_enhanced": {
+      "path": "/root/kawari-vice-color/src/x64sc",
+      "sha256": "16963c682741881f294bc6741c0dbcae1e08635f7dbfa71d9ddcec7efb9322bd",
+      "bytes": 11700944
+    },
+    "vice_legacy": {
+      "path": "/root/kawari-christmas-test/vice/src/x64sc",
+      "sha256": "2beffb6b5b9768885d95ef98a304693e8b81e565bd32f853f0ad6fc98c0b5c6f",
+      "bytes": 11706008
+    },
+    "jiffydos_c64": {
+      "path": "/root/kawari-paint-test-roms/JiffyDOS_C64.bin",
+      "sha256": "29f21fb4060c7a21ff3da5e6c89d42f9de82baf89d16b6c3ab56cc1bf7365cae",
+      "bytes": 8192
+    },
+    "jiffydos_1541": {
+      "path": "/root/kawari-paint-test-roms/JiffyDOS_C1541.bin",
+      "sha256": "2de4d06b4aa2a1b1129cc641a01cbac7e631de362dbd6fe2129eec7336afad53",
+      "bytes": 16384
+    }
+  }
+}

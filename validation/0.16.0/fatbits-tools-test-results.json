@@ -1,0 +1,12 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "passed": 6,
+  "checks": [
+    "Seven line/outline/filled shape tools match independent rasters across X=255; preview leaves layers and undo untouched; commit and undo preserve opaque zero",
+    "4x/8x custom brush Matte/Color/Replace, background silhouette, coverage eraser, transparency key, and right/bottom clipping preserve all other layers and brush bytes",
+    "Locked and hidden active layers reject brush and shape gestures without undo loss",
+    "Cancelled live shape never paints or consumes history",
+    "Custom silhouettes follow line/rectangle/circle/ellipse outlines; a later button chord retains press-time background ink",
+    "A maximum 64x48 custom brush paints beyond the zoom pane and clips at the document edge without point-list overflow"
+  ]
+}

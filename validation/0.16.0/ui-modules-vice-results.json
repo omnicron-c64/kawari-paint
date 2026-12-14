@@ -1,0 +1,29 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "checks": [
+        "Nested UI calls preserve all shared workspace",
+        "UI/chrome/FatBits corruption rejected before execution",
+        "Large overlay failure restores borrowed active pixels",
+        "Small/large module bounds and invalid IDs",
+        "Repaired modules recover; artwork and undo preserved"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "checks": [
+        "Nested UI calls preserve all shared workspace",
+        "UI/chrome/FatBits corruption rejected before execution",
+        "Large overlay failure restores borrowed active pixels",
+        "Small/large module bounds and invalid IDs",
+        "Repaired modules recover; artwork and undo preserved"
+      ]
+    }
+  ]
+}

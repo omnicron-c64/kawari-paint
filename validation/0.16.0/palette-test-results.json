@@ -1,0 +1,11 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "passed": 4,
+  "checks": [
+    "All 16 live RGB/YUV slots, accept/header persistence, exact RGB/YUV cancel and artwork/brush/history preservation REU=512KB",
+    "All 16 live RGB/YUV slots, accept/header persistence, exact RGB/YUV cancel and artwork/brush/history preservation REU=16MB",
+    "96 RGB vectors match independent YUV/luma/angle/amplitude integer oracle, including neutrals and all quadrants",
+    "YUV-only and RGB-only cores: reversible bank detection, hardware-style stale read latches, RGB working palette, native header and exact cancellation"
+  ],
+  "scope": "native 6510 execution in focused MMIO model; analog matching requires hardware"
+}

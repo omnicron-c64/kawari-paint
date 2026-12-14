@@ -1,0 +1,57 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "checks": [
+        "Native KWP1 import",
+        "Opaque base plus three empty layers",
+        "Default names/order/selection",
+        "RGB and ink restoration",
+        "Successful import clears undo",
+        "Save imported project as KWP2"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "bytes": 161510,
+      "checks": [
+        "160000 incompressible pixel/mask bytes",
+        "All live/staged records and bank boundaries",
+        "Native compression with literal and run boundaries",
+        "One complete project on dedicated D64",
+        "Independent decoded byte comparison"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "checks": [
+        "Native KWP1 import",
+        "Opaque base plus three empty layers",
+        "Default names/order/selection",
+        "RGB and ink restoration",
+        "Successful import clears undo",
+        "Save imported project as KWP2"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "bytes": 161510,
+      "checks": [
+        "160000 incompressible pixel/mask bytes",
+        "All live/staged records and bank boundaries",
+        "Native compression with literal and run boundaries",
+        "One complete project on dedicated D64",
+        "Independent decoded byte comparison"
+      ]
+    }
+  ]
+}

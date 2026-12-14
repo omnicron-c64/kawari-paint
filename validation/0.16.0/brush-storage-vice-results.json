@@ -1,0 +1,79 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "jiffy": false,
+      "passed": true,
+      "checks": [
+        "real cold load",
+        "cached after disk swap",
+        "KBR roundtrip with RGB provenance",
+        "spare metadata/cache restore",
+        "CRC/truncation/trailing/missing rejection",
+        "four layers palette and undo preserved"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "jiffy": false,
+      "passed": true,
+      "checks": [
+        "real cold load",
+        "cached after disk swap",
+        "KBR roundtrip with RGB provenance",
+        "spare metadata/cache restore",
+        "CRC/truncation/trailing/missing rejection",
+        "four layers palette and undo preserved"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "jiffy": true,
+      "passed": true,
+      "checks": [
+        "real cold load",
+        "cached after disk swap",
+        "KBR roundtrip with RGB provenance",
+        "spare metadata/cache restore",
+        "CRC/truncation/trailing/missing rejection",
+        "four layers palette and undo preserved"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "checks": [
+        "missing media",
+        "wrong ABI",
+        "wrong target",
+        "valid-CRC changed payload",
+        "oversize metadata",
+        "successful retry",
+        "drawing undo preserved"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "checks": [
+        "15 exact signed-handle stamp rasters",
+        "10 exact menu-edge feedback restores"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "checks": [
+        "15 exact signed-handle stamp rasters",
+        "10 exact menu-edge feedback restores"
+      ]
+    }
+  ]
+}

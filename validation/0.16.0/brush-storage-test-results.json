@@ -1,0 +1,10 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "passed": 4,
+  "checks": [
+    "Five handles stamp exact pixels at every canvas corner without wrapping",
+    "Handle-aware preview restores exact menu-edge and fullscreen pixels",
+    "REU spare brush restores exact cache, dimensions, transparency and handle",
+    "FatBits honors all five handles and signed clipping on the active layer"
+  ]
+}

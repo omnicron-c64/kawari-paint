@@ -1,0 +1,77 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "checks": [
+        "Active-only conics and filled shapes",
+        "Hardware/CPU custom brush coverage",
+        "Painting behind UI",
+        "Transparent-region flood and coverage erasing",
+        "Visible eyedropper",
+        "Exact four-layer project and flattened composite"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "checks": [
+        "Actual Layers requester",
+        "Compact visible into active",
+        "Hidden locked layer unchanged",
+        "Restore all source coverage and destination pixels with Undo"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "checks": [
+        "CRC rejection",
+        "Truncation rejection",
+        "Trailing-data rejection",
+        "Metadata validation",
+        "Four layers, palette and undo preserved on every failure"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "checks": [
+        "Active-only conics and filled shapes",
+        "Hardware/CPU custom brush coverage",
+        "Painting behind UI",
+        "Transparent-region flood and coverage erasing",
+        "Visible eyedropper",
+        "Exact four-layer project and flattened composite"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "checks": [
+        "Actual Layers requester",
+        "Compact visible into active",
+        "Hidden locked layer unchanged",
+        "Restore all source coverage and destination pixels with Undo"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "checks": [
+        "CRC rejection",
+        "Truncation rejection",
+        "Trailing-data rejection",
+        "Metadata validation",
+        "Four layers, palette and undo preserved on every failure"
+      ]
+    }
+  ]
+}

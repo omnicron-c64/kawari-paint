@@ -1,0 +1,12 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "passed": 6,
+  "checks": [
+    "4x grid=0: all 9728 output bytes, stage bounds and completion identity (304437 worker cycles)",
+    "4x grid=1: all 9728 output bytes, stage bounds and completion identity (295925 worker cycles)",
+    "8x grid=0: all 9728 output bytes, stage bounds and completion identity (227019 worker cycles)",
+    "8x grid=1: all 9728 output bytes, stage bounds and completion identity (221851 worker cycles)",
+    "Malformed signature/version/state/scale/dimensions/grid/source/destination rejected without stage writes",
+    "Out-of-range source color rejected before publishing output"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "passed": 10,
+  "checks": [
+    "test_codec_native",
+    "test_compaction_undo_hidden",
+    "test_conic_rasters",
+    "test_draw_and_masks",
+    "test_hardware_brush_coverage",
+    "test_overlap_order_and_visibility",
+    "test_preview_restores_layered_composite",
+    "test_span_coverage_and_lock",
+    "test_transparent_flood",
+    "test_undo_all_masks"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "sprites": "enhanced",
+      "passed": true,
+      "checks": [
+        "Mouse name/visibility/lock targets and gaps",
+        "Text screen separated from pointer patterns",
+        "Cached Space toggle preserves active pixels",
+        "Selection restores correct active pixels",
+        "Layer/palette/brush/undo preserved",
+        "KWP2 records mouse edits"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "sprites": "enhanced",
+      "passed": true,
+      "checks": [
+        "Mouse name/visibility/lock targets and gaps",
+        "Text screen separated from pointer patterns",
+        "Cached Space toggle preserves active pixels",
+        "Selection restores correct active pixels",
+        "Layer/palette/brush/undo preserved",
+        "KWP2 records mouse edits"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "sprites": "fallback",
+      "passed": true,
+      "checks": [
+        "Mouse name/visibility/lock targets and gaps",
+        "Text screen separated from pointer patterns",
+        "Cached Space toggle preserves active pixels",
+        "Selection restores correct active pixels",
+        "Layer/palette/brush/undo preserved",
+        "KWP2 records mouse edits"
+      ]
+    }
+  ]
+}

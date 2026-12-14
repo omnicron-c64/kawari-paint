@@ -1,0 +1,13 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "passed": 7,
+  "checks": [
+    "test_blank",
+    "test_composite_alpha_all_colors",
+    "test_invalid",
+    "test_kwp1",
+    "test_packet_overrun",
+    "test_random",
+    "test_reserved_and_order"
+  ]
+}

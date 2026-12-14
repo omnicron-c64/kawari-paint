@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/*
+!build/brush-baseline-v050.json
+releases/*
+!releases/0.16.0-beta.1/
+releases/0.16.0-beta.1/*.zip
+
+# Private physical-device deployment helpers
+tools/tc64*.py
+tools/upgrade_tc64*.py

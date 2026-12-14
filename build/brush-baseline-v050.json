@@ -1,0 +1,152 @@
+{
+  "version": "0.5.0",
+  "prg_sha256": "386f8894160b070dd4afd254f484cbdf00b5ed6a1856e271a7b061837318d4ce",
+  "standard": "pal",
+  "reu_kb": 0,
+  "brush_cycles": [
+    {
+      "kind": "show",
+      "mode": 0,
+      "position": [
+        150,
+        100
+      ],
+      "cycles": 1287
+    },
+    {
+      "kind": "stamp",
+      "mode": 0,
+      "position": [
+        150,
+        100
+      ],
+      "cycles": 24656
+    },
+    {
+      "kind": "show",
+      "mode": 0,
+      "position": [
+        240,
+        100
+      ],
+      "cycles": 585781
+    },
+    {
+      "kind": "stamp",
+      "mode": 0,
+      "position": [
+        240,
+        100
+      ],
+      "cycles": 572943
+    },
+    {
+      "kind": "show",
+      "mode": 0,
+      "position": [
+        273,
+        181
+      ],
+      "cycles": 294032
+    },
+    {
+      "kind": "stamp",
+      "mode": 0,
+      "position": [
+        273,
+        181
+      ],
+      "cycles": 293737
+    },
+    {
+      "kind": "show",
+      "mode": 0,
+      "position": [
+        255,
+        170
+      ],
+      "cycles": 348577
+    },
+    {
+      "kind": "stamp",
+      "mode": 0,
+      "position": [
+        255,
+        170
+      ],
+      "cycles": 346266
+    },
+    {
+      "kind": "show",
+      "mode": 2,
+      "position": [
+        150,
+        100
+      ],
+      "cycles": 1277
+    },
+    {
+      "kind": "stamp",
+      "mode": 2,
+      "position": [
+        150,
+        100
+      ],
+      "cycles": 24649
+    },
+    {
+      "kind": "show",
+      "mode": 2,
+      "position": [
+        240,
+        100
+      ],
+      "cycles": 619336
+    },
+    {
+      "kind": "stamp",
+      "mode": 2,
+      "position": [
+        240,
+        100
+      ],
+      "cycles": 605763
+    },
+    {
+      "kind": "show",
+      "mode": 2,
+      "position": [
+        273,
+        181
+      ],
+      "cycles": 308298
+    },
+    {
+      "kind": "stamp",
+      "mode": 2,
+      "position": [
+        273,
+        181
+      ],
+      "cycles": 307870
+    },
+    {
+      "kind": "show",
+      "mode": 2,
+      "position": [
+        255,
+        170
+      ],
+      "cycles": 366283
+    },
+    {
+      "kind": "stamp",
+      "mode": 2,
+      "position": [
+        255,
+        170
+      ],
+      "cycles": 364044
+    }
+  ]
+}

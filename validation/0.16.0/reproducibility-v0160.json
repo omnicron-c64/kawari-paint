@@ -1,0 +1,13 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "clean_build_matches": true,
+  "files": {
+    "kawari-paint.prg": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+    "kawari-paint.d64": "df91b8497f9f55cca627d15472a7e5213dbd247a984c6b9b6ea245ca1f9122b1",
+    "KPM7.KPM": "8cbb0cff4cdc1f81ada1a2c8cce1c031025d4b311b0a5de12643ee9f072065a5",
+    "KPM8.KPM": "8d11ee3a8806fb7f987ea36ed3c5913a59d9db8b689cabb913ced73fcb40e135",
+    "symbols.json": "a1d121dcb25866bb7f9f2a740046adc1a777426b39c54809518f3de48b86e16c",
+    "module-abi.inc": "3ea1a880d8ba5c8e28d99a83418bd787890bbf7778ab4105549430bc48906930"
+  },
+  "scope": "Fresh independent source/generator copy built with tools/build.py; byte-identical PRG, D64, sidecars, symbols and ABI."
+}

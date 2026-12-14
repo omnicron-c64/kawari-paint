@@ -1,0 +1,105 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "fallback": false,
+      "passed": true,
+      "exact_panes": 6,
+      "checks": [
+        "4x/8x independent pixel projection",
+        "Grid overlay and ungridded pixels",
+        "Odd X and >255 document positions",
+        "Artwork/coverage/palette/brush/undo preserved",
+        "Modal exit and VRAM lease release"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "fallback": false,
+      "passed": true,
+      "exact_panes": 6,
+      "checks": [
+        "4x/8x independent pixel projection",
+        "Grid overlay and ungridded pixels",
+        "Odd X and >255 document positions",
+        "Artwork/coverage/palette/brush/undo preserved",
+        "Modal exit and VRAM lease release"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "fallback": true,
+      "passed": true,
+      "exact_panes": 6,
+      "checks": [
+        "4x/8x independent pixel projection",
+        "Grid overlay and ungridded pixels",
+        "Odd X and >255 document positions",
+        "Artwork/coverage/palette/brush/undo preserved",
+        "Modal exit and VRAM lease release"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "exact_panes": 6,
+      "checks": [
+        "Interpolated layer-only stroke",
+        "One history frame per gesture",
+        "Undo while module borrows CPU canvas",
+        "Background ink and transparent erasing",
+        "Hidden/locked paint rejected without losing undo",
+        "Grid-independent composite picker",
+        "Save/exit restores exact active layer and custom brush"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "exact_panes": 8,
+      "checks": [
+        "Interpolated layer-only stroke",
+        "One history frame per gesture",
+        "Undo while module borrows CPU canvas",
+        "Background ink and transparent erasing",
+        "Hidden/locked paint rejected without losing undo",
+        "Grid-independent composite picker",
+        "Save/exit restores exact active layer and custom brush"
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "exact_panes": 10,
+      "checks": [
+        "Clickable zoom/grid/layer controls",
+        "Pan clamps at every page edge",
+        "Reference click recenters the editing pane",
+        "Stale reply and deadline use safe fallback; next worker recovers",
+        "Partial VRAM lease failure releases only owned buffers",
+        "View operations preserve art/palette/undo"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "exact_panes": 10,
+      "checks": [
+        "Clickable zoom/grid/layer controls",
+        "Pan clamps at every page edge",
+        "Reference click recenters the editing pane",
+        "Stale reply and deadline use safe fallback; next worker recovers",
+        "Partial VRAM lease failure releases only owned buffers",
+        "View operations preserve art/palette/undo"
+      ]
+    }
+  ]
+}

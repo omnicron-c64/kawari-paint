@@ -1,0 +1,619 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "test_sha256": "5f6fabfca5f2953c82dac0357651d9b72dc4cb751534f51147b71bd9b38a5da5",
+  "vice_binary_sha256": "2beffb6b5b9768885d95ef98a304693e8b81e565bd32f853f0ad6fc98c0b5c6f",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "exact_frames": 28,
+      "mid_fill_visible": true,
+      "brush_cycles": [
+        {
+          "case": "brush-0-150-100-show",
+          "mode": 0,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 1531
+        },
+        {
+          "case": "brush-0-150-100-stamp",
+          "mode": 0,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 745364
+        },
+        {
+          "case": "brush-0-240-100-show",
+          "mode": 0,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1383
+        },
+        {
+          "case": "brush-0-240-100-stamp",
+          "mode": 0,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1725949
+        },
+        {
+          "case": "brush-0-273-181-show",
+          "mode": 0,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1038
+        },
+        {
+          "case": "brush-0-273-181-stamp",
+          "mode": 0,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 999520
+        },
+        {
+          "case": "brush-0-255-170-show",
+          "mode": 0,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1081
+        },
+        {
+          "case": "brush-0-255-170-stamp",
+          "mode": 0,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1345859
+        },
+        {
+          "case": "brush-2-150-100-show",
+          "mode": 2,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 1521
+        },
+        {
+          "case": "brush-2-150-100-stamp",
+          "mode": 2,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 626029
+        },
+        {
+          "case": "brush-2-240-100-show",
+          "mode": 2,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1373
+        },
+        {
+          "case": "brush-2-240-100-stamp",
+          "mode": 2,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1798409
+        },
+        {
+          "case": "brush-2-273-181-show",
+          "mode": 2,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1028
+        },
+        {
+          "case": "brush-2-273-181-stamp",
+          "mode": 2,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1038947
+        },
+        {
+          "case": "brush-2-255-170-show",
+          "mode": 2,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1071
+        },
+        {
+          "case": "brush-2-255-170-stamp",
+          "mode": 2,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1400819
+        }
+      ]
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 16384,
+      "passed": true,
+      "exact_frames": 28,
+      "mid_fill_visible": true,
+      "brush_cycles": [
+        {
+          "case": "brush-0-150-100-show",
+          "mode": 0,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 1531
+        },
+        {
+          "case": "brush-0-150-100-stamp",
+          "mode": 0,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 745364
+        },
+        {
+          "case": "brush-0-240-100-show",
+          "mode": 0,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1383
+        },
+        {
+          "case": "brush-0-240-100-stamp",
+          "mode": 0,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1725949
+        },
+        {
+          "case": "brush-0-273-181-show",
+          "mode": 0,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1038
+        },
+        {
+          "case": "brush-0-273-181-stamp",
+          "mode": 0,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 999520
+        },
+        {
+          "case": "brush-0-255-170-show",
+          "mode": 0,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1081
+        },
+        {
+          "case": "brush-0-255-170-stamp",
+          "mode": 0,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1345859
+        },
+        {
+          "case": "brush-2-150-100-show",
+          "mode": 2,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 1521
+        },
+        {
+          "case": "brush-2-150-100-stamp",
+          "mode": 2,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 626029
+        },
+        {
+          "case": "brush-2-240-100-show",
+          "mode": 2,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1373
+        },
+        {
+          "case": "brush-2-240-100-stamp",
+          "mode": 2,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1798409
+        },
+        {
+          "case": "brush-2-273-181-show",
+          "mode": 2,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1028
+        },
+        {
+          "case": "brush-2-273-181-stamp",
+          "mode": 2,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1038947
+        },
+        {
+          "case": "brush-2-255-170-show",
+          "mode": 2,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1071
+        },
+        {
+          "case": "brush-2-255-170-stamp",
+          "mode": 2,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1400819
+        }
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 512,
+      "passed": true,
+      "exact_frames": 28,
+      "mid_fill_visible": true,
+      "brush_cycles": [
+        {
+          "case": "brush-0-150-100-show",
+          "mode": 0,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 1531
+        },
+        {
+          "case": "brush-0-150-100-stamp",
+          "mode": 0,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 745364
+        },
+        {
+          "case": "brush-0-240-100-show",
+          "mode": 0,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1383
+        },
+        {
+          "case": "brush-0-240-100-stamp",
+          "mode": 0,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1725949
+        },
+        {
+          "case": "brush-0-273-181-show",
+          "mode": 0,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1038
+        },
+        {
+          "case": "brush-0-273-181-stamp",
+          "mode": 0,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 999520
+        },
+        {
+          "case": "brush-0-255-170-show",
+          "mode": 0,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1081
+        },
+        {
+          "case": "brush-0-255-170-stamp",
+          "mode": 0,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1345859
+        },
+        {
+          "case": "brush-2-150-100-show",
+          "mode": 2,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 1521
+        },
+        {
+          "case": "brush-2-150-100-stamp",
+          "mode": 2,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 626029
+        },
+        {
+          "case": "brush-2-240-100-show",
+          "mode": 2,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1373
+        },
+        {
+          "case": "brush-2-240-100-stamp",
+          "mode": 2,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1798409
+        },
+        {
+          "case": "brush-2-273-181-show",
+          "mode": 2,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1028
+        },
+        {
+          "case": "brush-2-273-181-stamp",
+          "mode": 2,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1038947
+        },
+        {
+          "case": "brush-2-255-170-show",
+          "mode": 2,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1071
+        },
+        {
+          "case": "brush-2-255-170-stamp",
+          "mode": 2,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1400819
+        }
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "exact_frames": 28,
+      "mid_fill_visible": true,
+      "brush_cycles": [
+        {
+          "case": "brush-0-150-100-show",
+          "mode": 0,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 1531
+        },
+        {
+          "case": "brush-0-150-100-stamp",
+          "mode": 0,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 745364
+        },
+        {
+          "case": "brush-0-240-100-show",
+          "mode": 0,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1383
+        },
+        {
+          "case": "brush-0-240-100-stamp",
+          "mode": 0,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1725949
+        },
+        {
+          "case": "brush-0-273-181-show",
+          "mode": 0,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1038
+        },
+        {
+          "case": "brush-0-273-181-stamp",
+          "mode": 0,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 999520
+        },
+        {
+          "case": "brush-0-255-170-show",
+          "mode": 0,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1081
+        },
+        {
+          "case": "brush-0-255-170-stamp",
+          "mode": 0,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1345859
+        },
+        {
+          "case": "brush-2-150-100-show",
+          "mode": 2,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 1521
+        },
+        {
+          "case": "brush-2-150-100-stamp",
+          "mode": 2,
+          "position": [
+            150,
+            100
+          ],
+          "cycles": 626029
+        },
+        {
+          "case": "brush-2-240-100-show",
+          "mode": 2,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1373
+        },
+        {
+          "case": "brush-2-240-100-stamp",
+          "mode": 2,
+          "position": [
+            240,
+            100
+          ],
+          "cycles": 1798409
+        },
+        {
+          "case": "brush-2-273-181-show",
+          "mode": 2,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1028
+        },
+        {
+          "case": "brush-2-273-181-stamp",
+          "mode": 2,
+          "position": [
+            273,
+            181
+          ],
+          "cycles": 1038947
+        },
+        {
+          "case": "brush-2-255-170-show",
+          "mode": 2,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1071
+        },
+        {
+          "case": "brush-2-255-170-stamp",
+          "mode": 2,
+          "position": [
+            255,
+            170
+          ],
+          "cycles": 1400819
+        }
+      ]
+    }
+  ]
+}

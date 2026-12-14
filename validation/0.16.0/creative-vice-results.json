@@ -1,0 +1,55 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "runner_sha256": "d49fc09402c6a2ea5d50bb8f6e0da16d61cdaf4617b637859c8e92101138a59a",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "enhanced": true,
+      "passed": true,
+      "exact_frames": 27,
+      "vice_binary_sha256": "16963c682741881f294bc6741c0dbcae1e08635f7dbfa71d9ddcec7efb9322bd"
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 16384,
+      "enhanced": true,
+      "passed": true,
+      "exact_frames": 27,
+      "vice_binary_sha256": "16963c682741881f294bc6741c0dbcae1e08635f7dbfa71d9ddcec7efb9322bd"
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 512,
+      "enhanced": true,
+      "passed": true,
+      "exact_frames": 27,
+      "vice_binary_sha256": "16963c682741881f294bc6741c0dbcae1e08635f7dbfa71d9ddcec7efb9322bd"
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "enhanced": true,
+      "passed": true,
+      "exact_frames": 27,
+      "vice_binary_sha256": "16963c682741881f294bc6741c0dbcae1e08635f7dbfa71d9ddcec7efb9322bd"
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "enhanced": false,
+      "passed": true,
+      "exact_frames": 27,
+      "vice_binary_sha256": "2beffb6b5b9768885d95ef98a304693e8b81e565bd32f853f0ad6fc98c0b5c6f"
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "enhanced": false,
+      "passed": true,
+      "exact_frames": 27,
+      "vice_binary_sha256": "2beffb6b5b9768885d95ef98a304693e8b81e565bd32f853f0ad6fc98c0b5c6f"
+    }
+  ],
+  "scope": "Actual enhanced/legacy Kawari sprite compositing, Bezier gesture previews/commit/cancel, stationary and clipped FG/BG circular spray, undo and exact UI/document pixels"
+}

@@ -1,0 +1,50 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "vice_binary_sha256": "2beffb6b5b9768885d95ef98a304693e8b81e565bd32f853f0ad6fc98c0b5c6f",
+  "runner_sha256": "b4ea003941a9eefc8a7f9afa0746f10bae3110670431f3f267b8096e42ad7a87",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "exact_frames": 26,
+      "upper_reu_wrap_verified": false
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 2048,
+      "passed": true,
+      "exact_frames": 26,
+      "upper_reu_wrap_verified": false
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 16384,
+      "passed": true,
+      "exact_frames": 26,
+      "upper_reu_wrap_verified": true
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 512,
+      "passed": true,
+      "exact_frames": 26,
+      "upper_reu_wrap_verified": false
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 2048,
+      "passed": true,
+      "exact_frames": 26,
+      "upper_reu_wrap_verified": false
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "exact_frames": 26,
+      "upper_reu_wrap_verified": true
+    }
+  ],
+  "scope": "Exact preview/commit/undo for polygons and filled freehand, concavity/self-crossings, FG/BG/custom brushes, cancellation, full canvas and 16MB slot-248 wrap"
+}

@@ -1,0 +1,10 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "passed": 4,
+  "checks": [
+    "Independent KBR codec covers odd widths, max axes, transparency, RGB and exact CRC/EOF",
+    "Shipped KBR header validator rejects 13 malformed cases without changing current or spare brush",
+    "Native tightly packed brush file rows round-trip to the sparse 32-byte CPU cache",
+    "Native disk module validator enforces ID, target, length, expected checksum and build ABI while restoring the KERNAL bank"
+  ]
+}

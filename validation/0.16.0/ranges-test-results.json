@@ -1,0 +1,13 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "passed": 7,
+  "checks": [
+    "Packed bootstrap images round-trip and reject malformed tokens; native boot caches raw conversion/editor/FatBits/UI images exactly",
+    "Spread interpolates six-bit RGB with hardware MUL/DIV, converts every affected YUV slot, and Cancel restores RGB/artwork/settings",
+    "Horizontal/vertical rectangle, circle and ellipse gradients match independent clipped bounds and palette-index rasters across X=255",
+    "FatBits gradients retain clean previews, active-layer coverage and one undo per gesture at both gradient orientations",
+    "Shade clamps to the selected range; FatBits left/right strokes raise/lower existing covered pixels without changing other layers",
+    "Cycling wraps from slot zero, uses canonical RGB plus exact YUV rotations, leaves pixel indices untouched, and suspend restores the base palette",
+    "KWP2 PCR1 extension preserves four ranges, rate/direction, active range, fill/shade/cycle settings; malformed settings are rejected"
+  ]
+}

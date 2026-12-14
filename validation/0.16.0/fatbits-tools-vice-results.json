@@ -1,0 +1,31 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "passed": true,
+      "exact_panes": 58,
+      "checks": [
+        "Seven shape tools: clean live previews, exact four-layer bytes, opaque zero and one-step undo",
+        "4x/8x Matte/Color/Replace custom stamps, background ink, coverage erase and page-edge clipping",
+        "Pixel-exact reference and zoom panes after edits/undo/hover",
+        "Hidden/locked rejection, cancellation and preserved custom brush",
+        "Tool selection and unchanged KWP2 save path"
+      ]
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "passed": true,
+      "exact_panes": 58,
+      "checks": [
+        "Seven shape tools: clean live previews, exact four-layer bytes, opaque zero and one-step undo",
+        "4x/8x Matte/Color/Replace custom stamps, background ink, coverage erase and page-edge clipping",
+        "Pixel-exact reference and zoom panes after edits/undo/hover",
+        "Hidden/locked rejection, cancellation and preserved custom brush",
+        "Tool selection and unchanged KWP2 save path"
+      ]
+    }
+  ]
+}

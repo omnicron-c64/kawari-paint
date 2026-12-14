@@ -1,0 +1,175 @@
+{
+  "runner_sha256": "2c5fed44be6f7ca5fd469b30be0502de440116e06cc76660926c3c161a1edef9",
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "runs": [
+    {
+      "standard": "pal",
+      "reu_kb": 0,
+      "passed": true,
+      "accepted": false,
+      "checks": "Legible minimum-REU rejection"
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 128,
+      "passed": true,
+      "accepted": false,
+      "checks": "Legible minimum-REU rejection"
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 256,
+      "passed": true,
+      "accepted": false,
+      "checks": "Legible minimum-REU rejection"
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": true,
+      "exact_frames": 2
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 1024,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": false,
+      "exact_frames": 2
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 2048,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": false,
+      "exact_frames": 2
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 4096,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": false,
+      "exact_frames": 2
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 8192,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": false,
+      "exact_frames": 2
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 16384,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": true,
+      "exact_frames": 2
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 0,
+      "passed": true,
+      "accepted": false,
+      "checks": "Legible minimum-REU rejection"
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 128,
+      "passed": true,
+      "accepted": false,
+      "checks": "Legible minimum-REU rejection"
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 256,
+      "passed": true,
+      "accepted": false,
+      "checks": "Legible minimum-REU rejection"
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 512,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": true,
+      "exact_frames": 2
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 1024,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": false,
+      "exact_frames": 2
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 2048,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": false,
+      "exact_frames": 2
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 4096,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": false,
+      "exact_frames": 2
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 8192,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": false,
+      "exact_frames": 2
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "media": "prg",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": true,
+      "exact_frames": 2
+    },
+    {
+      "standard": "pal",
+      "reu_kb": 512,
+      "media": "d64",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": false,
+      "exact_frames": 2
+    },
+    {
+      "standard": "ntsc",
+      "reu_kb": 16384,
+      "media": "d64",
+      "passed": true,
+      "accepted": true,
+      "deep_module_allocator_tests": false,
+      "exact_frames": 2
+    }
+  ],
+  "scope": "Actual enhanced Kawari VICE: startup gate, all supported sizes, upper-bank allocator/mask transfers, executable module loading, nested context restoration, corrupted module rejection/recovery, PRG/D64 and exact startup frames"
+}

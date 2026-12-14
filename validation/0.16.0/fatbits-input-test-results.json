@@ -1,0 +1,14 @@
+{
+  "prg_sha256": "382aceb15f1d9dbe11f37462884e6c93030311bf18444e989cd4079fa3f8727b",
+  "passed": 8,
+  "checks": [
+    "Entry latches held keyboard state before the first worker operation",
+    "Held activation M does not immediately exit FatBits",
+    "Release followed by a new M press exits through the normal request flag",
+    "1351 left-button PB4 cannot masquerade as the M key",
+    "1351 right-button PB0 leaves comma picking available without false digits",
+    "Joystick fire/motion suppress interfering keyboard scans",
+    "Exit consumes its held key in the normal scanner; only release/new press reenters",
+    "Actual tool/filled keys, F1-F3 modes, Control cycling, F5 Shade, Shift-F5 exclusion, and diagonal/custom-brush targets select the intended operations"
+  ]
+}
